@@ -1,6 +1,11 @@
-# Toggle Private DNS
+# Introduction
 
 > **Tap QS Tile to turn on/off your Private DNS.**
+
+- [Introduction](#introduction)
+  - [Features](#features)
+  - [Requirements](#requirements)
+  - [Installation](#installation)
 
 ## Features
 

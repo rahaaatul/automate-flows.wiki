@@ -1,6 +1,11 @@
-# Private DNS Changer
+# Introduction
 
 > **Changes list of Private DNS' easily.**
+
+- [Introduction](#introduction)
+  - [Features](#features)
+  - [Requirements](#requirements)
+  - [Installation](#installation)
 
 ## Features
 

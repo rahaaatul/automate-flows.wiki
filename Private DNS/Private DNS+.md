@@ -1,6 +1,12 @@
-# Private DNS Changer
+# Introduction
 
 > **Enable Private DNS and change the host using a QS tile.**
+
+- [Introduction](#introduction)
+  - [Features](#features)
+  - [Requirements](#requirements)
+  - [Installation](#installation)
+  - [Configuration](#configuration)
 
 ## Features
 
