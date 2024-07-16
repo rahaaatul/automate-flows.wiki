@@ -1,3 +1,5 @@
-- Toggle Private DNS
-- Private DNS Changer
-- Private DNS+
+* [Home](https://github.com/rahaaatul/automate-flows/wiki/Home)
+* Private DNS Flows
+  * [Toggle Private DNS](https://github.com/rahaaatul/automate-flows/wiki/Toggle-Private-DNS)
+  * [Private DNS Changer](https://github.com/rahaaatul/automate-flows/wiki/Private-DNS-Changer)
+  * [Private DNS+](https://github.com/rahaaatul/automate-flows/wiki/Private-DNS-)
