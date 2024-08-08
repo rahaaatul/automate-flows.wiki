@@ -42,9 +42,9 @@ Table of Contents
 4. Check **Run on system startup** under **Safety**.
 5. Go to the Flows tab and Edit the flow.
 
-> [!NOTE]
->
-> - Skip this step if you already have a **generated key**.
+    > [!NOTE]
+    >
+    > - Skip this step if you already have a **generated key**.
 
    1. Open **Block #6** ADB protocol set.
    2. Tap on **INSTALL GENERATED KEY**.
