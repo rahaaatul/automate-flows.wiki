@@ -41,11 +41,7 @@ Table of Contents
      - Enter `Wi-Fi pairing code` to `Enter code that's shown` dialog at the top.
 4. Check **Run on system startup** under **Safety**.
 5. Go to the Flows tab and Edit the flow.
-
-    > [!NOTE]
-    >
-    > - Skip this step if you already have a **generated key**.
-
+   > Skip this step if you already have a **generated key**.
    1. Open **Block #6** ADB protocol set.
    2. Tap on **INSTALL GENERATED KEY**.
    3. Choose **VPN & app user certificate** if prompted.
