@@ -33,15 +33,15 @@ Table of Contents
    - `Ignore Battery Optimizations`
    - `Schedule Exact Alarms`
 3. Find **Privileged service start method** under **Privileged & Superuser**
-   - Select `Android Debug Bridge (ADB)`
-   - Go to **Developer options** and turn on **Wireless debugging**:
-     1. Check `Always allow on this network`.
-     2. Select allow on `allow wireless debugging on this network`.
-   - Tap on **Pair Device with pairing code**.
-     - Enter `Wi-Fi pairing code` to `Enter code that's shown` dialog at the top.
+   1. Select `Android Debug Bridge (ADB)`
+   2. Go to **Developer options** and turn on **Wireless debugging**:
+      - Check `Always allow on this network`.
+      - Select allow on `allow wireless debugging on this network`.
+   3. Tap on **Pair Device with pairing code**.
+      - Enter `Wi-Fi pairing code` to `Enter code that's shown` dialog at the top.
 4. Check **Run on system startup** under **Safety**.
 5. Go to the Flows tab and Edit the flow.
-   > Skip this step if you already have a **generated key**.
+   > - Skip the next step if you already have a **generated key**.
    1. Open **Block #6** ADB protocol set.
    2. Tap on **INSTALL GENERATED KEY**.
    3. Choose **VPN & app user certificate** if prompted.
