@@ -9,6 +9,7 @@ Table of Contents
     - [Download](#download)
     - [Configuration](#configuration)
       - [Giving Permissions](#giving-permissions)
+      - [Pairing Automate](#pairing-automate)
       - [Installing Generated Key](#installing-generated-key)
   - [Troubleshooting](#troubleshooting)
   - [Contribute](#contribute)
@@ -34,14 +35,17 @@ Table of Contents
    - `Ignore App Hibernation`
    - `Ignore Battery Optimizations`
    - `Schedule Exact Alarms`
-3. Find **Privileged service start method** under **Privileged & Superuser**
+3. Check **Run on system startup** under **Safety**.
+
+#### Pairing Automate
+
+1. Find **Privileged service start method** under **Privileged & Superuser**
    1. Select `Android Debug Bridge (ADB)`
    2. Go to **Developer options** and turn on **Wireless debugging**:
       - Check `Always allow on this network`.
       - Select allow on `allow wireless debugging on this network`.
    3. Tap on **Pair Device with pairing code**.
       - Enter `Wi-Fi pairing code` to `Enter code that's shown` dialog at the top.
-4. Check **Run on system startup** under **Safety**.
 
 #### Installing Generated Key
 
@@ -121,22 +125,22 @@ Table of Contents
 > - If fixes below don't work for you, [create an issue](https://github.com/rahaaatul/automate-flows/issues) **in detail**.
 
 - `android.security.KeyChainException: Certificate or private key inaccessible: Automate`
-  - Install Generated Key, then add it to Keychain alias.
+  - [Install Generated Key](#installing-generated-key).
 
 - `com.llamalab.automate.RequiredArgumentNullException: alias`
-  - Install Generated Key, then add it to Keychain alias.
+  - [Install Generated Key](#installing-generated-key).
 
 - `android.security.KeyChainException: Certificate or private key inaccessible:{certificate}`
-  - Re-install Generated Key, then add it to Keychain alias.
+  - [Re-install Generated Key](#installing-generated-key).
 
 - `android.system.ErrnoException: isConnected failed: ECONNREFUSED (Connection refused)`
-  - Try _Forget privileged service ADB keys_, then pair again.
+  - Try **Forget privileged service ADB keys** in Automate Settings under **Privileged & Superuser**, then [pair again](#pairing-automate).
 
 - `javax.net.ssl.SSLProtocolException: Read error: ssl=0xb400007dbbf10988: Failure in SSL library, usually a protocol error`
-  - Try pairing again.
+  - Try [pairing again](#pairing-automate).
 
 - `error:10000416:SSL routines:OPENSSL_internal:SSLV3_ALERT_CERTIFICATE_UNKNOWN (external/boringssl/src/ssl/tls_record.cc:592 0xb400007dbaa83600:0x00000003)`
-  - Try pairing again.
+  - Try [pairing again](#pairing-automate).
 
 ## Contribute
 
