@@ -8,10 +8,10 @@ Table of Contents
   - [Getting Started](#getting-started)
     - [Download](#download)
     - [Configuration](#configuration)
+      - [Giving Permissions](#giving-permissions)
+      - [Installing Generated Key](#installing-generated-key)
   - [Troubleshooting](#troubleshooting)
   - [Contribute](#contribute)
-
----
 
 ## Getting Started
 
@@ -22,6 +22,8 @@ Table of Contents
 3. Click on Download and go to flows tab.
 
 ### Configuration
+
+#### Giving Permissions
 
 1. Open Automate settings.
 2. Find **Privileges** under **Access Control**, tap then give access to:
@@ -40,23 +42,21 @@ Table of Contents
    3. Tap on **Pair Device with pairing code**.
       - Enter `Wi-Fi pairing code` to `Enter code that's shown` dialog at the top.
 4. Check **Run on system startup** under **Safety**.
-5. Go to the Flows tab and Edit the flow.
-   > - Skip the next step if you already have a **generated key**.
-   1. Open **Block #6** ADB protocol set.
-   2. Tap on **INSTALL GENERATED KEY**.
-   3. Choose **VPN & app user certificate** if prompted.
-   4. Rename it to `Automate`, or whatever you prefer and save it.
-   5. Select the generated key in **Keychain alias** under Input Arguments and save.
-   6. Go to **Block #18** and repeat step 5.
-   7. Save and start the flow.
+
+#### Installing Generated Key
 
 > [!NOTE]
 >
-> - Problem? Refer to [Troubleshooting](#troubleshooting).
+> - Skip the next step if you already have a **generated key**.
 >
-> - Didn't find the fix for your issue? Create an [issue](https://github.com/rahaaatul/automate-flows/issues) **in detail**.
 
----
+1. Open **Block #6** `ADB protocol set`.
+2. Tap on **INSTALL GENERATED KEY**.
+3. Choose **VPN & app user certificate** if prompted.
+4. Rename it to `Automate`, or whatever you prefer and save it.
+5. Select the generated key in **Keychain alias** under Input Arguments and save.
+6. Go to **Block #18** `ADB shell command` and repeat step 5.
+7. Save and start the flow.
 
 <!-- ## Blocks
 
@@ -115,6 +115,10 @@ Table of Contents
 --- -->
 
 ## Troubleshooting
+
+> [!NOTE]
+>
+> - If fixes below don't work for you, [create an issue](https://github.com/rahaaatul/automate-flows/issues) **in detail**.
 
 - `android.security.KeyChainException: Certificate or private key inaccessible: Automate`
   - Install Generated Key, then add it to Keychain alias.
